@@ -4,12 +4,10 @@
 * Afifah Noviani (G64170023) : Game Artist
 
 ### Deskripsi Game
-Walk A Beat merupakan endless game yang mengisahkan tentang seorang prajurit yang tersesat di hutan. Prajurit ingin kembali 
-kerajaannya dengan menyusuri hutan. Namun semua itu tidak bisa dilakukan dengan mudah karena sepanjang perjalanan dia harus
-menghindari atau menyerang apapun yang menghadangnya. Jenis game ini merupakan game VR yang dapat digunakan dengan device 
+Walk A Beat merupakan _endless game_ yang mengisahkan tentang seorang prajurit yang tersesat di hutan. Prajurit ingin kembali kerajaannya dengan menyusuri hutan. Namun semua itu tidak bisa dilakukan dengan mudah karena sepanjang perjalanan dia harus menghindari atau menyerang apapun yang menghadangnya. Jenis game ini merupakan game VR yang dapat digunakan dengan device 
 VR.
 
-### Cara permainan
+### Cara Permainan
 
 * Pemain harus menghindari rintangan dan musuh di depannya, dengan melakukan pergerakan ke kanan atau ke kiri
 * Pemain dapat menembak musuh jika memiliki _mana_
