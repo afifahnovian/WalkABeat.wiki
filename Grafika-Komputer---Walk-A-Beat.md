@@ -29,7 +29,7 @@ Unity3D dipilih karena penggunaannya yang mudah,memiliki fitur editor grafik _re
 
 <p align="center">
   <a href="">
-    <img src="https://github.com/afifahnovian/WalkABeat/Dokumentasi/Game.png" alt="Nonstop Defense" width=100 height=100>
+    <img src="https://github.com/afifahnovian/WalkABeat/blob/master/Dokumentasi/Game.png" alt="Game" width=100 height=100>
   </a>
 </p>
 
