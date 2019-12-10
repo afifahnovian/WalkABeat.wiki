@@ -25,7 +25,13 @@ Permainan Walk A Beat merupakan endless game dan berjenis Game 3D VR. Pengembang
 Unity3D dipilih karena penggunaannya yang mudah,memiliki fitur editor grafik _real-time_ yang dapat membuat dan menyunting project yang sedang dibuat dengan sangat mudah serta dapat berkolaborasi dalam pengerjaannya. Pembuatan asset menggunakan Blender untuk pembuatan asset 3D dan Adobe Illustrator untuk asset 2D.
 
 ### Gambar
-![](https://github.com/afifahnovian/WalkABeat/Dokumentasi/Game.png)
+# Nonstop Defense
+
+<p align="center">
+  <a href="">
+    <img src="https://github.com/afifahnovian/WalkABeat/Dokumentasi/Game.png" alt="Nonstop Defense" width=100 height=100>
+  </a>
+</p>
 
 ### File Exe
 File Exe dapat diakses melalui <http://bit.ly/walkabeat>
