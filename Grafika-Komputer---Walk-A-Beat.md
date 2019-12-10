@@ -50,5 +50,5 @@ Gambar Game Play
 
 
 
-### File Exe
+### File APK
 File Exe dapat diakses melalui <http://bit.ly/walkabeat>
