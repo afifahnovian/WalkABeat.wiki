@@ -26,12 +26,29 @@ Unity3D dipilih karena penggunaannya yang mudah,memiliki fitur editor grafik _re
 
 ### Gambar
 
-#### Game Play
+Gambar Menu
+<p align="center">
+  <a href="">
+    <img src="https://github.com/afifahnovian/WalkABeat/blob/master/Dokumentasi/Menu.png" alt="Game" width=700 height=300>
+  </a>
+</p>
+
+Gambar Rules
+<p align="center">
+  <a href="">
+    <img src="https://github.com/afifahnovian/WalkABeat/blob/master/Dokumentasi/Rules.png" alt="Game" width=700 height=300>
+  </a>
+</p>
+
+
+Gambar Game Play
 <p align="center">
   <a href="">
     <img src="https://github.com/afifahnovian/WalkABeat/blob/master/Dokumentasi/Game.png" alt="Game" width=700 height=300>
   </a>
 </p>
+
+
 
 ### File Exe
 File Exe dapat diakses melalui <http://bit.ly/walkabeat>
