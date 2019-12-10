@@ -26,4 +26,4 @@ Unity3D dipilih karena penggunaannya yang mudah,memiliki fitur editor grafik _re
 
 ### Gambar
 
-![Menu.](Menu.jpg)
+![Menu.](Menu.png)
