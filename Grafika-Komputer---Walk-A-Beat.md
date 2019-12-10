@@ -51,4 +51,4 @@ Gambar Game Play
 
 
 ### File APK
-File Exe dapat diakses melalui <http://bit.ly/walkabeat>
+File APK dapat diakses melalui <http://bit.ly/walkabeat>
