@@ -6,7 +6,7 @@
 ### Deskripsi Game
 Walk A Beat merupakan _obstacle race game_(jenis game yang mengharuskan player untuk menghindari rintangan sembari terus berjalan) yang mengisahkan tentang seorang prajurit yang tersesat di hutan. Prajurit ingin kembali kerajaannya dengan menyusuri hutan. Namun semua itu tidak bisa dilakukan dengan mudah karena sepanjang perjalanan dia harus menghindari atau menyerang apapun yang menghadangnya. Jenis game ini merupakan game VR yang dapat digunakan dengan device 
 VR.
-
+![](https://drive.google.com/open?id=1MUxQ8RJlvyf5M7IfvG662vU0okLvKsyE)
 ### Cara Permainan
 
 * Pemain harus menghindari rintangan dan musuh di depannya, dengan melakukan pergerakan ke kanan atau ke kiri
