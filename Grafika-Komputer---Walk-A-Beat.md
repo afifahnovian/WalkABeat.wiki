@@ -24,5 +24,6 @@ Goals dari permainan : mencapai skor tertinggi
 Permainan Walk A Beat merupakan endless game dan berjenis Game 3D VR. Pengembangan permainan Walk A Beat menggunakan aplikasi Unity3D untuk pembuatan permainan, Blender dan Adobe Illustrator untuk membuat asset permainan. Aplikasi 
 Unity3D dipilih karena penggunaannya yang mudah,memiliki fitur editor grafik _real-time_ yang dapat membuat dan menyunting project yang sedang dibuat dengan sangat mudah serta dapat berkolaborasi dalam pengerjaannya. Pembuatan asset menggunakan Blender untuk pembuatan asset 3D dan Adobe Illustrator untuk asset 2D.
 
+### Gambar
 
-
+![Menu.](menu.jpg){#fig.map width=50%}
