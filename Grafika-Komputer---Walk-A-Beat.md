@@ -52,3 +52,7 @@ Gambar Game Play
 
 ### File APK
 File APK dapat diakses melalui <http://bit.ly/walkabeat>
+
+### Video Youtube
+PC Demo : https://youtu.be/VP5Cy-4gjqE
+VR Smartphone Demo : https://youtu.be/rFjd6S46iwY
