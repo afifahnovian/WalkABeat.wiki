@@ -28,4 +28,4 @@ Unity3D dipilih karena penggunaannya yang mudah,memiliki fitur editor grafik _re
 ![](https://github.com/afifahnovian/WalkABeat/Dokumentasi/Game.png)
 
 ### File Exe
-Kunjungi <http://cs.ipb.ac.id> atau email ke <cs@ipb.ac.id>.
+File Exe dapat diakses melalui <http://bit.ly/walkabeat>
