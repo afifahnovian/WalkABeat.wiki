@@ -29,3 +29,12 @@ Unity3D dipilih karena penggunaannya yang mudah,memiliki fitur editor grafik _re
 
 ### File Exe
 File exe dapat di akses di <bit.ly/walkabeat>
+
+### Otomatis
+
+```markdown
+Kunjungi <http://cs.ipb.ac.id> atau email ke
+<cs@ipb.ac.id>.
+```
+
+Kunjungi <http://cs.ipb.ac.id> atau email ke <cs@ipb.ac.id>.
