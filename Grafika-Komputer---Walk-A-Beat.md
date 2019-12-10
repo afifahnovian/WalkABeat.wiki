@@ -32,9 +32,4 @@ File exe dapat di akses di <bit.ly/walkabeat>
 
 ### Otomatis
 
-```markdown
-Kunjungi <http://cs.ipb.ac.id> atau email ke
-<cs@ipb.ac.id>.
-```
-
 Kunjungi <http://cs.ipb.ac.id> atau email ke <cs@ipb.ac.id>.
