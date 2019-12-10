@@ -26,3 +26,6 @@ Unity3D dipilih karena penggunaannya yang mudah,memiliki fitur editor grafik _re
 
 ### Gambar
 ![](https://github.com/afifahnovian/WalkABeat/Dokumentasi/Game.png)
+
+### File Exe
+File exe dapat di akses di <bit.ly/walkabeat>
